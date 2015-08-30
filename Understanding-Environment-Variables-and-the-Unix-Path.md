@@ -1,0 +1,1 @@
+[理解Unix环境变量](https://cbednarski.com/articles/understanding-environment-variables-and-the-unix-path/)
